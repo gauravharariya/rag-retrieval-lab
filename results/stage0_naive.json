@@ -1,0 +1,92 @@
+{
+  "n_questions": 58,
+  "hit_rate@5": 0.8793103448275862,
+  "mrr@5": 0.8037356321839081,
+  "avg_latency_s": 0.03454552025630556,
+  "misses": [
+    {
+      "id": 4,
+      "question": "How do I configure a FastAPI backend to allow requests from a frontend running on `http://localhost:8080`?",
+      "expected": "tutorial/cors.md",
+      "got": [
+        "advanced/behind-a-proxy.md",
+        "tutorial/frontend.md",
+        "advanced/behind-a-proxy.md",
+        "advanced/wsgi.md",
+        "advanced/behind-a-proxy.md"
+      ]
+    },
+    {
+      "id": 14,
+      "question": "How does FastAPI handle dependency resolution when using an instance instead of a class?",
+      "expected": "advanced/advanced-dependencies.md",
+      "got": [
+        "tutorial/dependencies/sub-dependencies.md",
+        "tutorial/dependencies/dependencies-with-yield.md",
+        "tutorial/dependencies/dependencies-with-yield.md",
+        "tutorial/dependencies/dependencies-with-yield.md",
+        "tutorial/dependencies/dependencies-with-yield.md"
+      ]
+    },
+    {
+      "id": 19,
+      "question": "How can I ensure that a token has the necessary scopes for a specific path operation using FastAPI?",
+      "expected": "advanced/security/oauth2-scopes.md",
+      "got": [
+        "tutorial/bigger-applications.md",
+        "tutorial/dependencies/dependencies-with-yield.md",
+        "tutorial/testing.md",
+        "tutorial/security/first-steps.md",
+        "tutorial/body.md"
+      ]
+    },
+    {
+      "id": 28,
+      "question": "How can I reuse a security system across multiple endpoints in FastAPI?",
+      "expected": "tutorial/security/get-current-user.md",
+      "got": [
+        "tutorial/dependencies/index.md",
+        "tutorial/dependencies/sub-dependencies.md",
+        "tutorial/security/first-steps.md",
+        "tutorial/handling-errors.md",
+        "tutorial/security/first-steps.md"
+      ]
+    },
+    {
+      "id": 35,
+      "question": "How does FastAPI handle the serialization and deserialization of `datetime` types in requests and responses?",
+      "expected": "tutorial/extra-data-types.md",
+      "got": [
+        "advanced/dataclasses.md",
+        "advanced/custom-response.md",
+        "advanced/response-change-status-code.md",
+        "advanced/generate-clients.md",
+        "advanced/using-request-directly.md"
+      ]
+    },
+    {
+      "id": 57,
+      "question": "How do I ensure that certain code runs only when my FastAPI application is executed directly and not when it's imported by another file?",
+      "expected": "tutorial/debugging.md",
+      "got": [
+        "tutorial/dependencies/index.md",
+        "tutorial/bigger-applications.md",
+        "tutorial/frontend.md",
+        "tutorial/index.md",
+        "tutorial/dependencies/dependencies-with-yield.md"
+      ]
+    },
+    {
+      "id": 67,
+      "question": "How can I configure FastAPI to use a mock user for testing without calling an external authentication service?",
+      "expected": "advanced/testing-dependencies.md",
+      "got": [
+        "tutorial/first-steps.md",
+        "tutorial/security/first-steps.md",
+        "tutorial/first-steps.md",
+        "tutorial/security/get-current-user.md",
+        "tutorial/testing.md"
+      ]
+    }
+  ]
+}

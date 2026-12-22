@@ -1,0 +1,6 @@
+chromadb
+rank_bm25
+sentence-transformers
+requests
+numpy
+tqdm

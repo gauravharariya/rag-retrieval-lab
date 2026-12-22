@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "question": "How can I return different HTTP status codes for the same path operation in FastAPI?",
+    "source_page": "advanced/additional-status-codes.md",
+    "source_section": "Additional status codes",
+    "keep": true
+  },
+  {
+    "id": 2,
+    "question": "How can I deploy my FastAPI application to FastAPI Cloud using the command line?",
+    "source_page": "tutorial/first-steps.md",
+    "source_section": "Deploy your app (optional)",
+    "keep": true
+  },
+  {
+    "id": 3,
+    "question": "How can I extend the OpenAPI schema for a path operation in FastAPI?",
+    "source_page": "advanced/path-operation-advanced-configuration.md",
+    "source_section": "OpenAPI Extra",
+    "keep": true
+  },
+  {
+    "id": 4,
+    "question": "How do I configure a FastAPI backend to allow requests from a frontend running on `http://localhost:8080`?",
+    "source_page": "tutorial/cors.md",
+    "source_section": "Steps",
+    "keep": true
+  },
+  {
+    "id": 5,
+    "question": "How do I handle webhook URLs and request sending logic in FastAPI?",
+    "source_page": "advanced/openapi-webhooks.md",
+    "source_section": "Webhooks steps",
+    "keep": true
+  },
+  {
+    "id": 6,
+    "question": "How do I include an additional key in the request body of a FastAPI endpoint so that it is treated as a body parameter instead of a query parameter?",
+    "source_page": "tutorial/body-multiple-params.md",
+    "source_section": "Singular values in body",
+    "keep": true
+  },
+  {
+    "id": 7,
+    "question": "How do I create a middleware in FastAPI to modify the response before it is sent back to the client?",
+    "source_page": "tutorial/middleware.md",
+    "source_section": "Create a middleware",
+    "keep": true
+  },
+  {
+    "id": 8,
+    "question": "How can I ensure a string field in a Pydantic model is validated as a valid URL?",
+    "source_page": "tutorial/body-nested-models.md",
+    "source_section": "Special types and validation",
+    "keep": true
+  },
+  {
+    "id": 9,
+    "question": "How do I set a response status code in a FastAPI path operation?",
+    "source_page": "tutorial/path-operation-configuration.md",
+    "source_section": "Response Status Code",
+    "keep": true
+  },
+  {
+    "id": 10,
+    "question": "How does FastAPI handle JSON serialization when a response model is used in a path operation?",
+    "source_page": "advanced/response-directly.md",
+    "source_section": "How a Response Model Works",
+    "keep": true
+  },
+  {
+    "id": 11,
+    "question": "How do I set a default value and add validation for a query parameter in FastAPI?",
+    "source_page": "tutorial/query-params-str-validations.md",
+    "source_section": "Alternative (old): `Query` as the default value",
+    "keep": true
+  },
+  {
+    "id": 12,
+    "question": "How can I access the raw request object in FastAPI to read the body without validation or documentation?",
+    "source_page": "advanced/using-request-directly.md",
+    "source_section": "Details about the `Request` object",
+    "keep": true
+  },
+  {
+    "id": 13,
+    "question": "How does FastAPI handle the root path for sub-applications when they are mounted?",
+    "source_page": "advanced/sub-applications.md",
+    "source_section": "Technical Details: `root_path`",
+    "keep": true
+  },
+  {
+    "id": 14,
+    "question": "How does FastAPI handle dependency resolution when using an instance instead of a class?",
+    "source_page": "advanced/advanced-dependencies.md",
+    "source_section": "Use the instance as a dependency",
+    "keep": true
+  },
+  {
+    "id": 15,
+    "question": "How does FastAPI handle sending a callback notification to an external API after processing an invoice?",
+    "source_page": "advanced/openapi-callbacks.md",
+    "source_section": "An app with callbacks",
+    "keep": true
+  },
+  {
+    "id": 16,
+    "question": "How do I add an ASGI middleware to a FastAPI application while ensuring proper handling of server errors and custom exception handlers?",
+    "source_page": "advanced/middleware.md",
+    "source_section": "Adding ASGI middlewares",
+    "keep": true
+  },
+  {
+    "id": 17,
+    "question": "How do I add dependencies that apply to all path operations in a FastAPI application?",
+    "source_page": "tutorial/dependencies/global-dependencies.md",
+    "source_section": "Global Dependencies",
+    "keep": true
+  },
+  {
+    "id": 18,
+    "question": "How can I return a custom response in FastAPI without it being included in the OpenAPI documentation?",
+    "source_page": "advanced/custom-response.md",
+    "source_section": "Return a `Response`",
+    "keep": true
+  },
+  {
+    "id": 19,
+    "question": "How can I ensure that a token has the necessary scopes for a specific path operation using FastAPI?",
+    "source_page": "advanced/security/oauth2-scopes.md",
+    "source_section": "More details about `SecurityScopes`",
+    "keep": true
+  },
+  {
+    "id": 20,
+    "question": "How does FastAPI handle boolean query parameters with different case variations or string values?",
+    "source_page": "tutorial/query-params.md",
+    "source_section": "Query parameter type conversion",
+    "keep": true
+  },
+  {
+    "id": 21,
+    "question": "How can I set custom headers in a FastAPI response using the `Response` parameter?",
+    "source_page": "advanced/response-headers.md",
+    "source_section": "Use a `Response` parameter",
+    "keep": true
+  },
+  {
+    "id": 22,
+    "question": "How do I declare header parameters in FastAPI using the `Header` class?",
+    "source_page": "tutorial/header-params.md",
+    "source_section": "Declare `Header` parameters",
+    "keep": true
+  },
+  {
+    "id": 23,
+    "question": "How does FastAPI handle JSON request bodies when the `Content-Type` header is not set to `application/json`?",
+    "source_page": "advanced/strict-content-type.md",
+    "source_section": "Strict Content-Type Checking",
+    "keep": true
+  },
+  {
+    "id": 24,
+    "question": "How do I add metadata like descriptions and external documentation links to tags in FastAPI?",
+    "source_page": "tutorial/metadata.md",
+    "source_section": "Metadata for tags",
+    "keep": true
+  },
+  {
+    "id": 25,
+    "question": "How can I use dependencies in a path operation decorator to ensure they are executed without causing unused parameter errors in my FastAPI code?",
+    "source_page": "tutorial/dependencies/dependencies-in-path-operation-decorators.md",
+    "source_section": "Add `dependencies` to the *path operation decorator*",
+    "keep": true
+  },
+  {
+    "id": 26,
+    "question": "How do I declare and handle cookie parameters in FastAPI?",
+    "source_page": "tutorial/cookie-params.md",
+    "source_section": "Declare `Cookie` parameters",
+    "keep": true
+  },
+  {
+    "id": 27,
+    "question": "How do I handle the order of parameters in a FastAPI endpoint when some have defaults and others don't?",
+    "source_page": "tutorial/path-params-numeric-validations.md",
+    "source_section": "Order the parameters as you need",
+    "keep": true
+  },
+  {
+    "id": 28,
+    "question": "How can I reuse a security system across multiple endpoints in FastAPI?",
+    "source_page": "tutorial/security/get-current-user.md",
+    "source_section": "Code size",
+    "keep": true
+  },
+  {
+    "id": 29,
+    "question": "How do I set environment variables for a FastAPI application when running the server?",
+    "source_page": "advanced/settings.md",
+    "source_section": "Run the server",
+    "keep": true
+  },
+  {
+    "id": 30,
+    "question": "How do I send data from a client to my FastAPI application using a request body?",
+    "source_page": "tutorial/body.md",
+    "source_section": "Request Body",
+    "keep": true
+  }
+]

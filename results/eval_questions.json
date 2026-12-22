@@ -1,0 +1,505 @@
+[
+  {
+    "id": 1,
+    "question": "How can I return different HTTP status codes for the same path operation in FastAPI?",
+    "source_page": "advanced/additional-status-codes.md",
+    "source_section": "Additional status codes",
+    "keep": true
+  },
+  {
+    "id": 2,
+    "question": "How can I deploy my FastAPI application to FastAPI Cloud using the command line?",
+    "source_page": "tutorial/first-steps.md",
+    "source_section": "Deploy your app (optional)",
+    "keep": true
+  },
+  {
+    "id": 3,
+    "question": "How can I extend the OpenAPI schema for a path operation in FastAPI?",
+    "source_page": "advanced/path-operation-advanced-configuration.md",
+    "source_section": "OpenAPI Extra",
+    "keep": true
+  },
+  {
+    "id": 4,
+    "question": "How do I configure a FastAPI backend to allow requests from a frontend running on `http://localhost:8080`?",
+    "source_page": "tutorial/cors.md",
+    "source_section": "Steps",
+    "keep": true
+  },
+  {
+    "id": 5,
+    "question": "How do I document webhooks that my FastAPI app sends to subscribers?",
+    "source_page": "advanced/openapi-webhooks.md",
+    "source_section": "Webhooks steps",
+    "keep": true,
+    "note": "reworded for clarity"
+  },
+  {
+    "id": 6,
+    "question": "How do I include an additional key in the request body of a FastAPI endpoint so that it is treated as a body parameter instead of a query parameter?",
+    "source_page": "tutorial/body-multiple-params.md",
+    "source_section": "Singular values in body",
+    "keep": true
+  },
+  {
+    "id": 7,
+    "question": "How do I create a middleware in FastAPI to modify the response before it is sent back to the client?",
+    "source_page": "tutorial/middleware.md",
+    "source_section": "Create a middleware",
+    "keep": true
+  },
+  {
+    "id": 8,
+    "question": "How can I ensure a string field in a Pydantic model is validated as a valid URL?",
+    "source_page": "tutorial/body-nested-models.md",
+    "source_section": "Special types and validation",
+    "keep": true
+  },
+  {
+    "id": 9,
+    "question": "How do I set a response status code in a FastAPI path operation?",
+    "source_page": "tutorial/path-operation-configuration.md",
+    "source_section": "Response Status Code",
+    "keep": false,
+    "note": "dropped: ambiguous source page"
+  },
+  {
+    "id": 10,
+    "question": "How does FastAPI handle JSON serialization when a response model is used in a path operation?",
+    "source_page": "advanced/response-directly.md",
+    "source_section": "How a Response Model Works",
+    "keep": false,
+    "note": "dropped: ambiguous source page"
+  },
+  {
+    "id": 11,
+    "question": "How do I set a default value and add validation for a query parameter in FastAPI?",
+    "source_page": "tutorial/query-params-str-validations.md",
+    "source_section": "Alternative (old): `Query` as the default value",
+    "keep": true
+  },
+  {
+    "id": 12,
+    "question": "How can I access the raw request object in FastAPI to read the body without validation or documentation?",
+    "source_page": "advanced/using-request-directly.md",
+    "source_section": "Details about the `Request` object",
+    "keep": true
+  },
+  {
+    "id": 13,
+    "question": "How does FastAPI handle the root path for sub-applications when they are mounted?",
+    "source_page": "advanced/sub-applications.md",
+    "source_section": "Technical Details: `root_path`",
+    "keep": true
+  },
+  {
+    "id": 14,
+    "question": "How does FastAPI handle dependency resolution when using an instance instead of a class?",
+    "source_page": "advanced/advanced-dependencies.md",
+    "source_section": "Use the instance as a dependency",
+    "keep": true
+  },
+  {
+    "id": 15,
+    "question": "How does FastAPI handle sending a callback notification to an external API after processing an invoice?",
+    "source_page": "advanced/openapi-callbacks.md",
+    "source_section": "An app with callbacks",
+    "keep": true
+  },
+  {
+    "id": 16,
+    "question": "How do I add an ASGI middleware to a FastAPI application while ensuring proper handling of server errors and custom exception handlers?",
+    "source_page": "advanced/middleware.md",
+    "source_section": "Adding ASGI middlewares",
+    "keep": true
+  },
+  {
+    "id": 17,
+    "question": "How do I add dependencies that apply to all path operations in a FastAPI application?",
+    "source_page": "tutorial/dependencies/global-dependencies.md",
+    "source_section": "Global Dependencies",
+    "keep": true
+  },
+  {
+    "id": 18,
+    "question": "How can I return a custom response in FastAPI without it being included in the OpenAPI documentation?",
+    "source_page": "advanced/custom-response.md",
+    "source_section": "Return a `Response`",
+    "keep": false,
+    "note": "dropped: ambiguous source page"
+  },
+  {
+    "id": 19,
+    "question": "How can I ensure that a token has the necessary scopes for a specific path operation using FastAPI?",
+    "source_page": "advanced/security/oauth2-scopes.md",
+    "source_section": "More details about `SecurityScopes`",
+    "keep": true
+  },
+  {
+    "id": 20,
+    "question": "How does FastAPI handle boolean query parameters with different case variations or string values?",
+    "source_page": "tutorial/query-params.md",
+    "source_section": "Query parameter type conversion",
+    "keep": true
+  },
+  {
+    "id": 21,
+    "question": "How can I set custom headers in a FastAPI response using the `Response` parameter?",
+    "source_page": "advanced/response-headers.md",
+    "source_section": "Use a `Response` parameter",
+    "keep": true
+  },
+  {
+    "id": 22,
+    "question": "How do I declare header parameters in FastAPI using the `Header` class?",
+    "source_page": "tutorial/header-params.md",
+    "source_section": "Declare `Header` parameters",
+    "keep": true
+  },
+  {
+    "id": 23,
+    "question": "How does FastAPI handle JSON request bodies when the `Content-Type` header is not set to `application/json`?",
+    "source_page": "advanced/strict-content-type.md",
+    "source_section": "Strict Content-Type Checking",
+    "keep": true
+  },
+  {
+    "id": 24,
+    "question": "How do I add metadata like descriptions and external documentation links to tags in FastAPI?",
+    "source_page": "tutorial/metadata.md",
+    "source_section": "Metadata for tags",
+    "keep": true
+  },
+  {
+    "id": 25,
+    "question": "How can I use dependencies in a path operation decorator to ensure they are executed without causing unused parameter errors in my FastAPI code?",
+    "source_page": "tutorial/dependencies/dependencies-in-path-operation-decorators.md",
+    "source_section": "Add `dependencies` to the *path operation decorator*",
+    "keep": true
+  },
+  {
+    "id": 26,
+    "question": "How do I declare and handle cookie parameters in FastAPI?",
+    "source_page": "tutorial/cookie-params.md",
+    "source_section": "Declare `Cookie` parameters",
+    "keep": true
+  },
+  {
+    "id": 27,
+    "question": "How do I handle the order of parameters in a FastAPI endpoint when some have defaults and others don't?",
+    "source_page": "tutorial/path-params-numeric-validations.md",
+    "source_section": "Order the parameters as you need",
+    "keep": true
+  },
+  {
+    "id": 28,
+    "question": "How can I reuse a security system across multiple endpoints in FastAPI?",
+    "source_page": "tutorial/security/get-current-user.md",
+    "source_section": "Code size",
+    "keep": true
+  },
+  {
+    "id": 29,
+    "question": "How do I set environment variables for a FastAPI application when running the server?",
+    "source_page": "advanced/settings.md",
+    "source_section": "Run the server",
+    "keep": true
+  },
+  {
+    "id": 30,
+    "question": "How do I send data from a client to my FastAPI application using a request body?",
+    "source_page": "tutorial/body.md",
+    "source_section": "Request Body",
+    "keep": true
+  },
+  {
+    "id": 31,
+    "question": "How do I use `Field` to define model attributes in FastAPI, and how does it relate to parameters in path operation functions?",
+    "source_page": "tutorial/body-fields.md",
+    "source_section": "Declare model attributes",
+    "keep": true
+  },
+  {
+    "id": 32,
+    "question": "How do I generate a URL path for a link to the same site using Jinja templates in FastAPI?",
+    "source_page": "advanced/templates.md",
+    "source_section": "URL paths in templates",
+    "keep": true
+  },
+  {
+    "id": 33,
+    "question": "How do I set up and use the `TestClient` for testing a FastAPI application with pytest?",
+    "source_page": "tutorial/testing.md",
+    "source_section": "Using `TestClient`",
+    "keep": true
+  },
+  {
+    "id": 34,
+    "question": "How does the `jsonable_encoder` in FastAPI convert a Pydantic model into a JSON-compatible format?",
+    "source_page": "tutorial/encoder.md",
+    "source_section": "Using the `jsonable_encoder`",
+    "keep": true
+  },
+  {
+    "id": 35,
+    "question": "How does FastAPI handle the serialization and deserialization of `datetime` types in requests and responses?",
+    "source_page": "tutorial/extra-data-types.md",
+    "source_section": "Other data types",
+    "keep": true
+  },
+  {
+    "id": 36,
+    "question": "How can I use dataclasses with Pydantic in FastAPI to handle nested data structures in request bodies and response models?",
+    "source_page": "advanced/dataclasses.md",
+    "source_section": "Dataclasses in Nested Data Structures",
+    "keep": true
+  },
+  {
+    "id": 37,
+    "question": "How do I define scopes in an OAuth2 flow using FastAPI?",
+    "source_page": "tutorial/security/simple-oauth2.md",
+    "source_section": "`scope`",
+    "keep": false,
+    "note": "dropped: overlaps with advanced oauth2-scopes page"
+  },
+  {
+    "id": 38,
+    "question": "How do examples added to Pydantic models with `schema_extra` or `Field(examples=...)` affect the OpenAPI documentation in FastAPI?",
+    "source_page": "tutorial/schema-extra-example.md",
+    "source_section": "Pydantic and FastAPI `examples`",
+    "keep": true
+  },
+  {
+    "id": 39,
+    "question": "How can I integrate external Python packages with my FastAPI application using dependencies?",
+    "source_page": "tutorial/dependencies/index.md",
+    "source_section": "**FastAPI** plug-ins",
+    "keep": false,
+    "note": "dropped: vague, no clear home page"
+  },
+  {
+    "id": 40,
+    "question": "How do I set up a test to mock GitHub responses for a FastAPI application that uses a lifespan dependency?",
+    "source_page": "advanced/testing-lifespan.md",
+    "source_section": "Test with a fixed GitHub response",
+    "keep": true
+  },
+  {
+    "id": 41,
+    "question": "How do I set cookies when returning a `Response` directly in FastAPI?",
+    "source_page": "advanced/response-cookies.md",
+    "source_section": "Return a `Response` directly",
+    "keep": true
+  },
+  {
+    "id": 42,
+    "question": "How do I handle base64 encoded bytes in a Pydantic model using FastAPI?",
+    "source_page": "advanced/json-base64-bytes.md",
+    "source_section": "Pydantic `bytes`",
+    "keep": true
+  },
+  {
+    "id": 43,
+    "question": "How do I handle both file uploads and form fields in a FastAPI endpoint?",
+    "source_page": "tutorial/request-forms-and-files.md",
+    "source_section": "Define `File` and `Form` parameters",
+    "keep": true
+  },
+  {
+    "id": 44,
+    "question": "How do I handle WebSocket disconnections and broadcast messages to remaining clients in FastAPI?",
+    "source_page": "advanced/websockets.md",
+    "source_section": "Handling disconnections and multiple clients",
+    "keep": true
+  },
+  {
+    "id": 45,
+    "question": "How do I write an asynchronous test for a FastAPI application using pytest and the AsyncClient?",
+    "source_page": "advanced/async-tests.md",
+    "source_section": "In Detail",
+    "keep": true
+  },
+  {
+    "id": 46,
+    "question": "What is a callable in the context of FastAPI dependencies?",
+    "source_page": "tutorial/dependencies/classes-as-dependencies.md",
+    "source_section": "What makes a dependency",
+    "keep": true
+  },
+  {
+    "id": 47,
+    "question": "How do I create a custom exception handler in FastAPI to handle a specific exception and return a custom JSON response with a specific HTTP status code?",
+    "source_page": "tutorial/handling-errors.md",
+    "source_section": "Install custom exception handlers",
+    "keep": true
+  },
+  {
+    "id": 48,
+    "question": "How can I configure FastAPI to disable logging of unhandled exceptions and request validation failures?",
+    "source_page": "advanced/opentelemetry.md",
+    "source_section": "Inspect errors",
+    "keep": false,
+    "note": "dropped: question does not match source section"
+  },
+  {
+    "id": 49,
+    "question": "How can I make the generated client method names more readable in FastAPI?",
+    "source_page": "advanced/generate-clients.md",
+    "source_section": "Client Method Names",
+    "keep": true
+  },
+  {
+    "id": 50,
+    "question": "How do I properly use WSGIMiddleware with a2wsgi in FastAPI?",
+    "source_page": "advanced/wsgi.md",
+    "source_section": "Using `WSGIMiddleware`",
+    "keep": true
+  },
+  {
+    "id": 51,
+    "question": "How do I include a leading slash in a path parameter when defining a URL in FastAPI?",
+    "source_page": "tutorial/path-params.md",
+    "source_section": "Path convertor",
+    "keep": true
+  },
+  {
+    "id": 52,
+    "question": "How do I serve a static frontend application built with a tool like Vite or React using FastAPI?",
+    "source_page": "tutorial/frontend.md",
+    "source_section": "Frontend",
+    "keep": true
+  },
+  {
+    "id": 53,
+    "question": "How can I prevent my FastAPI application from accepting extra cookies sent by clients?",
+    "source_page": "tutorial/cookie-param-models.md",
+    "source_section": "Forbid Extra Cookies",
+    "keep": true
+  },
+  {
+    "id": 54,
+    "question": "How do I proceed after completing the Tutorial - User Guide to further enhance my FastAPI application?",
+    "source_page": "tutorial/index.md",
+    "source_section": "Advanced User Guide",
+    "keep": false,
+    "note": "dropped: meta question about the docs"
+  },
+  {
+    "id": 55,
+    "question": "How can I change the status code of a response in a FastAPI path operation function?",
+    "source_page": "advanced/response-change-status-code.md",
+    "source_section": "Use a `Response` parameter",
+    "keep": true
+  },
+  {
+    "id": 56,
+    "question": "How does FastAPI handle form data encoding when files are included in a request?",
+    "source_page": "tutorial/request-files.md",
+    "source_section": "What is \"Form Data\"",
+    "keep": false,
+    "note": "dropped: overlaps with request-forms-and-files"
+  },
+  {
+    "id": 57,
+    "question": "How do I ensure that certain code runs only when my FastAPI application is executed directly and not when it's imported by another file?",
+    "source_page": "tutorial/debugging.md",
+    "source_section": "About `__name__ == \"__main__\"`",
+    "keep": true
+  },
+  {
+    "id": 58,
+    "question": "How do I properly use background tasks in FastAPI to ensure they are handled correctly by the framework?",
+    "source_page": "tutorial/background-tasks.md",
+    "source_section": "Technical Details",
+    "keep": false,
+    "note": "dropped: vague wording"
+  },
+  {
+    "id": 59,
+    "question": "How does FastAPI handle connection maintenance for Server-Sent Events (SSE) by default?",
+    "source_page": "tutorial/server-sent-events.md",
+    "source_section": "Technical Details",
+    "keep": true
+  },
+  {
+    "id": 60,
+    "question": "How do I access the interactive documentation for testing my FastAPI application?",
+    "source_page": "tutorial/security/first-steps.md",
+    "source_section": "Check it",
+    "keep": false,
+    "note": "dropped: many pages mention interactive docs"
+  },
+  {
+    "id": 61,
+    "question": "How do I make a header parameter optional in FastAPI so that it can accept partial fields and handle missing values?",
+    "source_page": "tutorial/header-param-models.md",
+    "source_section": "Optional Header Parameter Models",
+    "keep": true
+  },
+  {
+    "id": 62,
+    "question": "How do I set a default body size limit for a router in FastAPI?",
+    "source_page": "advanced/request-body-limits.md",
+    "source_section": "Set a default for a router",
+    "keep": true
+  },
+  {
+    "id": 63,
+    "question": "How can I implement OAuth2 with scopes in FastAPI to manage fine-grained permissions for my application?",
+    "source_page": "tutorial/security/oauth2-jwt.md",
+    "source_section": "Recap",
+    "keep": false,
+    "note": "dropped: better answered by oauth2-scopes page"
+  },
+  {
+    "id": 64,
+    "question": "How do I configure a SQLModel engine to allow FastAPI to use the same SQLite database across multiple threads?",
+    "source_page": "tutorial/sql-databases.md",
+    "source_section": "Create an Engine",
+    "keep": true
+  },
+  {
+    "id": 65,
+    "question": "How does FastAPI handle sending data to a client in a streaming manner?",
+    "source_page": "tutorial/stream-json-lines.md",
+    "source_section": "What is a Stream?",
+    "keep": false,
+    "note": "dropped: overlaps with stream-data and SSE pages"
+  },
+  {
+    "id": 66,
+    "question": "How do I handle partial updates in FastAPI using Pydantic models and ensure only the provided fields are updated?",
+    "source_page": "tutorial/body-updates.md",
+    "source_section": "Partial updates recap",
+    "keep": true
+  },
+  {
+    "id": 67,
+    "question": "How can I configure FastAPI to use a mock user for testing without calling an external authentication service?",
+    "source_page": "advanced/testing-dependencies.md",
+    "source_section": "Use cases: external service",
+    "keep": true
+  },
+  {
+    "id": 68,
+    "question": "How can I create a dependency in FastAPI that also relies on another dependency and uses a cookie for fallback values?",
+    "source_page": "tutorial/dependencies/sub-dependencies.md",
+    "source_section": "Second dependency, \"dependable\" and \"dependant\"",
+    "keep": true
+  },
+  {
+    "id": 69,
+    "question": "What HTTP status code should I use when a resource is successfully created in FastAPI?",
+    "source_page": "tutorial/response-status-code.md",
+    "source_section": "About HTTP status codes",
+    "keep": true
+  },
+  {
+    "id": 70,
+    "question": "How can I share an HTTP client across multiple requests in FastAPI to reuse open connections?",
+    "source_page": "advanced/lifespan.md",
+    "source_section": "Share an HTTP client across requests",
+    "keep": true
+  }
+]
