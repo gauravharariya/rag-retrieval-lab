@@ -4,12 +4,15 @@ Indexing (once):  load pages -> fixed-size chunks -> embed (nomic) -> store in C
 Query (each q):   embed question -> top-k nearest chunks -> (optionally) LLM answer
 
 Usage:
-    python src/naive_rag.py                 # index if needed, then evaluate
-    python src/naive_rag.py --reindex       # rebuild the Chroma collection
-    python src/naive_rag.py --ask "How do I declare a path parameter?"
+    python naive_rag/naive_rag.py                 # index if needed, then evaluate
+    python naive_rag/naive_rag.py --reindex       # rebuild the Chroma collection
+    python naive_rag/naive_rag.py --ask "How do I declare a path parameter?"
 """
 import json
+import pathlib
 import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "common"))
 
 import chromadb
 from tqdm import tqdm

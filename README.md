@@ -33,22 +33,25 @@ pip install -r requirements.txt
 
 Run, in order:
 ```bash
-python src/download_data.py                 # 1. download the FastAPI docs
-python src/make_eval_questions.py 30        # 2. draft eval questions (then review results/eval_questions.json)
-python src/naive_rag.py                     # 3. build the index and score naive RAG
-python src/naive_rag.py --ask "your question"   # optional: see retrieval + an answer
+python common/download_data.py                 # 1. download the FastAPI docs
+python common/make_eval_questions.py 30        # 2. draft eval questions (then review results/eval_questions.json)
+python naive_rag/naive_rag.py                  # 3. build the index and score naive RAG
+python naive_rag/naive_rag.py --ask "your question"   # optional: see retrieval + an answer
 ```
 
 ## Layout
 ```
-src/
+common/
   download_data.py        fetch the docs
   common.py               loading, cleaning, Ollama helpers
   make_eval_questions.py  LLM-drafted evaluation questions
   metrics.py              hit rate@k and MRR
-  naive_rag.py            Stage 0: naive RAG baseline
+naive_rag/
+  naive_rag.py            Part 1 / Stage 0: naive RAG baseline
+advanced_rag/
+  README.md               Part 2 / Stages 1-4 (coming next)
 results/
-  eval_questions.json     reviewed evaluation set
+  eval_questions.json     reviewed evaluation set (shared)
   stage0_naive.json       baseline scores and misses
 ```
 
